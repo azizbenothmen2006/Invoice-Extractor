@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invoice extractor</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 980px; margin: 40px auto; padding: 0 16px; color: #1c2430; }
+    form { border: 2px dashed #b8c2d0; border-radius: 10px; padding: 20px; }
+    button, .download { background: #2456d6; color: white; border: 0; border-radius: 6px; padding: 8px 16px; text-decoration: none; cursor: pointer; }
+    .table { overflow-x: auto; margin: 24px 0; }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; }
+    th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e2e7ee; vertical-align: top; }
+    .ok { color: #17703a; font-weight: 600; }
+    .review { color: #a35200; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Invoice extractor</h1>
+  <p>Upload text-based PDF invoices (English or German). Files stay on this computer.</p>
+  <form method="post" enctype="multipart/form-data">
+    <input type="file" name="invoices" accept=".pdf" multiple required>
+    <button type="submit">Extract</button>
+  </form>
+  {% if error %}<p class="review">{{ error }}</p>{% endif %}
+  {% if rows %}
+  <div class="table">
+    <table>
+      <tr><th>File</th><th>Date</th><th>Vendor</th><th>Total</th><th>Currency</th><th>Status</th><th>Reason</th></tr>
+      {% for row in rows %}
+      <tr>
+        <td>{{ row.file }}</td>
+        <td>{{ row.date.strftime("%d.%m.%Y") if row.date else "" }}</td>
+        <td>{{ row.vendor or "" }}</td>
+        <td>{{ "{:,.2f}".format(row.total) if row.total is not none else "" }}</td>
+        <td>{{ row.currency or "" }}</td>
+        <td class="{{ 'ok' if row.status == 'OK' else 'review' }}">{{ row.status }}</td>
+        <td>{{ row.reason }}</td>
+      </tr>
+      {% endfor %}
+    </table>
+  </div>
+  <a class="download" download="invoices.xlsx"
+     href="data:application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;base64,{{ excel }}">Download Excel</a>
+  {% endif %}
+</body>
+</html>

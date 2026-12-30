@@ -1,0 +1,72 @@
+{
+  "holdout_01.pdf": {
+    "date": "2026-03-17",
+    "vendor": "Fernhollow Joinery Ltd",
+    "total": "2980.80",
+    "currency": "GBP",
+    "status": "OK"
+  },
+  "holdout_02.pdf": {
+    "date": "2026-05-04",
+    "vendor": "Brennholz & Wärme Kästner GmbH",
+    "total": "749.70",
+    "currency": "EUR",
+    "status": "OK"
+  },
+  "holdout_03.pdf": {
+    "date": null,
+    "vendor": "Quillstone Analytics LLC",
+    "total": "6450.00",
+    "currency": null,
+    "status": "Needs review"
+  },
+  "holdout_04.pdf": {
+    "date": "2026-09-08",
+    "vendor": "Praxis für Physiotherapie Sonnleitner",
+    "total": "312.00",
+    "currency": "EUR",
+    "status": "OK"
+  },
+  "holdout_05.pdf": {
+    "date": "2026-07-22",
+    "vendor": "Alpenblick Druckerei AG",
+    "total": "1341.10",
+    "currency": "CHF",
+    "status": "OK"
+  },
+  "holdout_06.pdf": {
+    "date": "2026-10-13",
+    "vendor": "Copperkettle Catering Co.",
+    "total": "1875.50",
+    "currency": "EUR",
+    "status": "OK"
+  },
+  "holdout_07.pdf": {
+    "date": "2026-02-11",
+    "vendor": "Nordlicht IT-Service UG (haftungsbeschränkt)",
+    "total": null,
+    "currency": null,
+    "status": "Needs review"
+  },
+  "holdout_08.pdf": {
+    "date": "2026-11-30",
+    "vendor": "Saguaro Freight Partners, Inc.",
+    "total": "4218.36",
+    "currency": "USD",
+    "status": "OK"
+  },
+  "holdout_09.pdf": {
+    "date": "2026-04-02",
+    "vendor": "Gärtnerei Morgentau",
+    "total": "482.75",
+    "currency": "EUR",
+    "status": "OK"
+  },
+  "holdout_10.pdf": {
+    "date": null,
+    "vendor": "Studio Vellichor",
+    "total": "640.00",
+    "currency": "GBP",
+    "status": "Needs review"
+  }
+}

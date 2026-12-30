@@ -1,0 +1,7 @@
+# Used by the program
+pdfplumber==0.11.11
+openpyxl==3.1.5
+Flask==3.1.3
+# Used for development (sample invoices and tests)
+reportlab==5.2.0
+pytest==9.2.0

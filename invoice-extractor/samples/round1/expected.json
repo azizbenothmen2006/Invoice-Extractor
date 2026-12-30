@@ -1,0 +1,72 @@
+{
+  "holdout_01.pdf": {
+    "date": "2026-03-14",
+    "vendor": "Brightwater Studio Ltd",
+    "total": "2982.00",
+    "currency": "GBP",
+    "status": "OK"
+  },
+  "holdout_02.pdf": {
+    "date": "2026-06-02",
+    "vendor": "Tischlerei Holzmann GmbH",
+    "total": "2349.06",
+    "currency": "EUR",
+    "status": "OK"
+  },
+  "holdout_03.pdf": {
+    "date": "2026-09-08",
+    "vendor": "Cedar Ridge IT Services, Inc.",
+    "total": "1762.04",
+    "currency": "USD",
+    "status": "OK"
+  },
+  "holdout_04.pdf": {
+    "date": "2026-08-19",
+    "vendor": "Grünwerk Gartenbau AG",
+    "total": "2518.73",
+    "currency": "CHF",
+    "status": "OK"
+  },
+  "holdout_05.pdf": {
+    "date": null,
+    "vendor": "NORTHGATE COURIERS LIMITED",
+    "total": "492.60",
+    "currency": "GBP",
+    "status": "Needs review"
+  },
+  "holdout_06.pdf": {
+    "date": "2026-11-07",
+    "vendor": "Elektro Brandt e.K.",
+    "total": "1084.57",
+    "currency": "EUR",
+    "status": "OK"
+  },
+  "holdout_07.pdf": {
+    "date": "2026-10-21",
+    "vendor": "Marigold Event Catering LLC",
+    "total": "4576.00",
+    "currency": null,
+    "status": "Needs review"
+  },
+  "holdout_08.pdf": {
+    "date": "2026-09-30",
+    "vendor": "Nordlicht Softwarehaus UG (haftungsbeschränkt)",
+    "total": null,
+    "currency": null,
+    "status": "Needs review"
+  },
+  "holdout_09.pdf": {
+    "date": "2026-01-05",
+    "vendor": "Quillon Translation Partners",
+    "total": "2123.43",
+    "currency": "EUR",
+    "status": "OK"
+  },
+  "holdout_10.pdf": {
+    "date": "2026-02-12",
+    "vendor": "Fotoatelier Morgenrot",
+    "total": "500.00",
+    "currency": "EUR",
+    "status": "OK"
+  }
+}

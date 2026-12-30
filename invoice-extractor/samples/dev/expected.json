@@ -1,0 +1,86 @@
+{
+  "01_en_simple.pdf": {
+    "date": "2026-03-14",
+    "vendor": "Brightwater Supplies Ltd",
+    "total": "1240.50",
+    "currency": "GBP",
+    "status": "OK"
+  },
+  "02_de_tax.pdf": {
+    "date": "2026-02-05",
+    "vendor": "Müller Bürotechnik GmbH",
+    "total": "1234.03",
+    "currency": "EUR",
+    "status": "OK"
+  },
+  "03_en_subtotal.pdf": {
+    "date": "2026-04-22",
+    "vendor": "Northfield Analytics Inc.",
+    "total": "2705.00",
+    "currency": "USD",
+    "status": "OK"
+  },
+  "04_de_two_dates.pdf": {
+    "date": "2026-05-18",
+    "vendor": "Hansa Logistik AG",
+    "total": "642.60",
+    "currency": "EUR",
+    "status": "OK"
+  },
+  "05_en_two_dates.pdf": {
+    "date": "2026-05-31",
+    "vendor": "Cedar & Pine Studio LLC",
+    "total": "950.00",
+    "currency": "EUR",
+    "status": "OK"
+  },
+  "06_de_missing_total.pdf": {
+    "date": "2026-07-09",
+    "vendor": "Nordlicht Elektro GmbH",
+    "total": null,
+    "currency": null,
+    "status": "Needs review"
+  },
+  "07_de_customer_first.pdf": {
+    "date": "2026-03-12",
+    "vendor": "Weserdruck GmbH & Co. KG",
+    "total": "89.90",
+    "currency": "EUR",
+    "status": "OK"
+  },
+  "08_en_ambiguous_date.pdf": {
+    "date": null,
+    "vendor": "Summit Tools Ltd",
+    "total": "310.00",
+    "currency": "GBP",
+    "status": "Needs review"
+  },
+  "09_en_dollar_sign.pdf": {
+    "date": "2026-08-03",
+    "vendor": "Maple Print Inc.",
+    "total": "480.00",
+    "currency": null,
+    "status": "Needs review"
+  },
+  "10_en_conflicting_totals.pdf": {
+    "date": "2026-09-21",
+    "vendor": "Riverside Catering Ltd",
+    "total": null,
+    "currency": null,
+    "status": "Needs review"
+  },
+  "11_de_footer_vendor.pdf": {
+    "date": "2026-10-30",
+    "vendor": "Feldmann Gartenbau e.K.",
+    "total": "2380.00",
+    "currency": "EUR",
+    "status": "OK"
+  },
+  "12_en_no_vendor_suffix.pdf": {
+    "date": "2026-11-02",
+    "vendor": "Blue Door Bakery",
+    "total": "76.40",
+    "currency": "EUR",
+    "status": "OK"
+  }
+}
